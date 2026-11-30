@@ -1,6 +1,6 @@
 # LUNARIS
 
-LUNARIS is a deep-violet, liquid-glass bar for Windows. Everything lives on one 40px top bar: a launcher, a keyboard-shortcut panel, Komorebi workspaces and controls, a taskbar with hover previews, a centered clock between a media pill and a live audio visualizer, and a right cluster made of a grouped system capsule, a network capsule, language, volume, notifications and power.
+LUNARIS is a deep-violet, liquid-glass Yasb bar theme. Everything lives on one 40px top bar: a launcher, a keyboard-shortcut panel, Komorebi workspaces and controls, a taskbar with hover previews, a centered clock between a media pill and a live audio visualizer, and a right cluster made of a grouped system capsule, a network capsule, language, volume, notifications and power.
 
 The surfaces are one family: dark glass capsules with a hairline lavender edge and soft 11px corners. Colour is reserved for state — green, yellow and red for load, a lighter purple segment for the network readout, red when the connection drops. Numbers use a monospaced Nerd Font with fixed columns, so the bar does not twitch as values change.
 
